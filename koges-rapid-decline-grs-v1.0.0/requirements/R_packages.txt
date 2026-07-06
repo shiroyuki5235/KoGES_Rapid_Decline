@@ -1,0 +1,15 @@
+data.table
+ggplot2
+survival
+pROC
+grid
+openxlsx
+clusterProfiler
+ReactomePA
+org.Hs.eg.db
+TxDb.Hsapiens.UCSC.hg19.knownGene
+SNPlocs.Hsapiens.dbSNP155.GRCh37
+GenomicRanges
+IRanges
+AnnotationDbi
+enrichR

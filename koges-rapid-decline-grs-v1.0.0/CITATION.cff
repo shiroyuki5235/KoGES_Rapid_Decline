@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite this software repository."
+title: "KoGES rapid FEV1 decline genetic risk score analysis code"
+type: software
+authors:
+  - family-names: "Roh"
+    given-names: "Sanghyun"
+    affiliation: "Department of Medical Science, Soonchunhyang University"
+    orcid: "https://orcid.org/0000-0001-9989-323X"
+  - family-names: "Kang"
+    given-names: "Sun-Young"
+    affiliation: "Institute for Molecular Metabolism Innovation, Soonchunhyang University"
+    orcid: "https://orcid.org/0000-0002-8843-6006"
+version: "1.0.0"
+date-released: "2026-07-06"
+license: "MIT"
+keywords:
+  - KoGES
+  - GWAS
+  - FEV1
+  - rapid decline
+  - genetic risk score
+  - PRS
+  - R

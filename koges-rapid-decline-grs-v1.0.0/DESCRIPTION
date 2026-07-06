@@ -1,0 +1,29 @@
+Package: KoGESRapidDeclineGRSAnalysisCode
+Type: Project
+Title: Analysis Code for KoGES Rapid FEV1 Decline Genetic Risk Score Workflow
+Version: 1.0.0
+Authors@R: c(
+    person(given = "Sanghyun", family = "Roh", role = c("aut", "cre"), comment = c(ORCID = "0000-0001-9989-323X", Affiliation = "Department of Medical Science, Soonchunhyang University")),
+    person(given = "Sun-Young", family = "Kang", role = "aut", comment = c(ORCID = "0000-0002-8843-6006", Affiliation = "Institute for Molecular Metabolism Innovation, Soonchunhyang University"))
+    )
+Description: Code-only project repository for KoGES rapid FEV1 decline GWAS, 62-SNP weighted genetic risk score construction, 5-SNP compact score construction, association analyses, ROC/AUC analyses, and SNP annotation/pathway input generation. Controlled-access data and generated results are not included.
+License: MIT
+Encoding: UTF-8
+Depends: R (>= 4.2.0)
+Imports:
+    data.table,
+    ggplot2,
+    survival,
+    pROC,
+    grid,
+    openxlsx
+Suggests:
+    clusterProfiler,
+    ReactomePA,
+    org.Hs.eg.db,
+    TxDb.Hsapiens.UCSC.hg19.knownGene,
+    SNPlocs.Hsapiens.dbSNP155.GRCh37,
+    GenomicRanges,
+    IRanges,
+    AnnotationDbi,
+    enrichR
